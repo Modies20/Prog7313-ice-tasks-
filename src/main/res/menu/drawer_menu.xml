@@ -23,4 +23,16 @@
             android:title="Settings" />
     </group>
 
+    <group android:title="External">
+        <item
+            android:id="@+id/nav_website"
+            android:icon="@android:drawable/ic_menu_view"
+            android:title="Visit Nature Website" />
+
+        <item
+            android:id="@+id/nav_email"
+            android:icon="@android:drawable/ic_menu_send"
+            android:title="Send Feedback" />
+    </group>
+
 </menu>
